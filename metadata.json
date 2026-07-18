@@ -1,0 +1,6 @@
+{
+  "name": "Monthly Expense Tracker",
+  "description": "An elegant, interactive single-screen dashboard to log, analyze, and manage monthly personal expenses and budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
